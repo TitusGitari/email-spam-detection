@@ -1,0 +1,22 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Model files (optional - you might want to include these)
+*.pkl
+*.joblib
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
